@@ -1,0 +1,7 @@
+<svg width="220" height="64" viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="20" y="18" width="32" height="28" rx="14" fill="#101820" stroke="#F97316" stroke-width="2" />
+  <path d="M36 24c-5.246 0-9.5 4.254-9.5 9.5S30.754 43 36 43s9.5-4.254 9.5-9.5S41.246 24 36 24Zm0 14.2a4.7 4.7 0 1 1 0-9.4a4.7 4.7 0 0 1 0 9.4Z" fill="#F97316" />
+  <text x="70" y="38" fill="#FFFFFF" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="24" font-weight="600" letter-spacing="0.04em">
+    Claude Code
+  </text>
+</svg>

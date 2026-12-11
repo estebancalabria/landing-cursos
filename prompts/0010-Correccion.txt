@@ -1,0 +1,612 @@
+# Rediseño integral de landing-cursos: Vibe Coding Estructurado
+
+## Objetivo
+
+Quiero que realices un **rediseño completo y profundo** de la landing existente del curso **Vibe Coding Estructurado**.
+
+La implementación actual es insatisfactoria. Presenta problemas importantes de composición, jerarquía visual, identidad gráfica, organización de contenidos, comunicación comercial y experiencia de usuario.
+
+No quiero pequeños ajustes cosméticos ni una reorganización de las mismas tarjetas.
+
+**Quiero una transformación visual significativa, con calidad de diseño profesional, manteniendo la información válida del proyecto.**
+
+Trabajá directamente sobre la aplicación existente.
+
+---
+
+## 1. Skill obligatoria
+
+Antes de modificar archivos, leé íntegramente:
+
+`.agents/skills/frontend-design/SKILL.md`
+
+Utilizá esta Skill como referencia principal para las decisiones de diseño y experiencia de usuario.
+
+Aplicá sus instrucciones y recursos asociados cuando corresponda.
+
+**No utilices `frontend-app-builder`.**
+
+La aplicación ya existe. No necesitamos reconstruir su arquitectura ni reinicializar el proyecto.
+
+No reinstales Skills ni dependencias.
+
+Al finalizar, explicá concretamente qué recomendaciones de `frontend-design` aplicaste.
+
+No alcanza con afirmar que utilizaste la Skill.
+
+---
+
+## 2. Dirección artística
+
+Quiero una landing tecnológica contemporánea, sofisticada, visualmente atractiva y con una identidad propia.
+
+El diseño debe transmitir:
+
+- Innovación.
+- Desarrollo asistido por IA.
+- Profesionalismo.
+- Aprendizaje práctico.
+- Metodología estructurada.
+- Tecnología moderna.
+
+Evitá las plantillas corporativas genéricas.
+
+Busco una experiencia visual memorable, con composiciones originales, excelente tipografía, profundidad, contrastes y elementos gráficos relacionados con el desarrollo de software y los agentes de IA.
+
+Tenés libertad para modificar la paleta de colores, la distribución y los componentes actuales.
+
+### Principio fundamental
+
+**No consideres que un componente está bien diseñado simplemente porque está alineado, tiene bordes redondeados y utiliza los colores de la página.**
+
+Evaluá:
+
+- Composición.
+- Jerarquía.
+- Proporciones.
+- Espaciado.
+- Legibilidad.
+- Equilibrio visual.
+- Función comunicativa.
+- Relación con los demás elementos.
+
+Evitá convertir toda la página en una sucesión interminable de tarjetas rectangulares.
+
+Cada sección debe tener una composición visual adecuada a su contenido.
+
+---
+
+## 3. Corrección de defectos visuales existentes
+
+La implementación actual presenta problemas concretos que debés corregir.
+
+### 3.1. Hero
+
+El hero actual tiene una composición desequilibrada.
+
+Problemas identificados:
+
+- La fotografía está demasiado baja respecto del título.
+- Las columnas no tienen un equilibrio visual convincente.
+- El título está excesivamente fragmentado.
+- El robot superpuesto parece un sticker agregado sin integración visual.
+- Existe espacio desaprovechado.
+- El CTA secundario tiene poco protagonismo.
+
+Rediseñá completamente esta sección.
+
+Quiero:
+
+- Una composición impactante.
+- Excelente equilibrio entre texto e imagen.
+- Tipografía con personalidad.
+- Un título con saltos de línea deliberados.
+- Elementos gráficos integrados.
+- CTA claramente diferenciados.
+- Una primera impresión que transmita calidad tecnológica.
+
+No conserves elementos decorativos que no aporten valor.
+
+### 3.2. Navegación
+
+Corregí:
+
+- Enlaces que se parten en dos líneas.
+- Distribución horizontal deficiente.
+- Espaciados inconsistentes.
+- Falta de personalidad del identificador visual.
+- Botones con textos fragmentados.
+
+La navegación debe ser clara, equilibrada y responsive.
+
+En dispositivos móviles, implementá una solución de navegación adecuada.
+
+### 3.3. Numeración y jerarquía
+
+Los números de resultados, clases y entregables actualmente tienen muy poco protagonismo.
+
+Rediseñá su tratamiento visual.
+
+Utilizá numeración con intención editorial:
+
+- Tamaños tipográficos adecuados.
+- Contrastes.
+- Composición.
+- Ritmo visual.
+- Relación clara entre número y contenido.
+
+Los números deben ayudar a organizar y recorrer la información.
+
+No quiero pequeños `01`, `02` o `#1` utilizados como decoración sin impacto.
+
+Tampoco es necesario que todos los números sean gigantes. La jerarquía debe responder al contexto.
+
+### 3.4. Metodología
+
+La sección actual es especialmente pobre.
+
+Presenta seis etapas distribuidas en columnas y otras seis tarjetas con agentes.
+
+No comunica visualmente un proceso.
+
+Reemplazala por una representación visual del flujo:
+
+**Idea → Requerimientos → Arquitectura → Desarrollo → Testing → Entrega**
+
+Quiero que se comprenda:
+
+- Cómo evoluciona una idea.
+- Cómo intervienen los agentes especializados.
+- Cómo se conectan las etapas.
+- Dónde participa la revisión humana.
+- Cómo se llega a un prototipo funcional.
+
+Utilizá una composición original, conexiones visuales y animaciones con propósito.
+
+Esta debe ser una de las secciones protagonistas de la página.
+
+### 3.5. Resultados y beneficios
+
+La implementación actual utiliza tarjetas casi idénticas con números pequeños.
+
+Rediseñá esta sección para destacar los resultados más importantes.
+
+Utilizá diferentes niveles de jerarquía.
+
+No todos los beneficios necesitan ocupar exactamente el mismo espacio.
+
+Priorizá la claridad y el impacto visual.
+
+### 3.6. Programa
+
+Conservá las cinco clases y su progresión académica.
+
+El diseño actual presenta cinco bloques enormes y prácticamente idénticos.
+
+Reemplazá esa composición por una experiencia más interesante.
+
+Podés utilizar:
+
+- Línea de tiempo.
+- Progresión visual.
+- Etapas conectadas.
+- Componentes expandibles.
+- Numeración destacada.
+- Interacciones moderadas.
+
+La secuencia debe resultar fácil de entender.
+
+No modifiques arbitrariamente el contenido académico.
+
+### 3.7. Entregables
+
+La sección actual parece un inventario administrativo.
+
+Problemas:
+
+- Seis tarjetas demasiado similares.
+- Repetición innecesaria de la palabra «ASSET».
+- Numeración decorativa.
+- Falta de jerarquía.
+- Ausencia de representaciones visuales de los entregables.
+
+Rediseñala para mostrar resultados tangibles.
+
+Destacá especialmente el prototipo funcional y los elementos reutilizables que recibe el participante.
+
+### 3.8. Instructor
+
+La sección actual está visualmente desequilibrada.
+
+La fotografía aparece en el hero, pero no en la sección dedicada al instructor.
+
+Reorganizá la presentación de Esteban Calabria.
+
+Quiero:
+
+- Una composición visual profesional.
+- Mejor integración de fotografía y contenido.
+- Información relevante sin repeticiones.
+- Trayectoria y credenciales presentadas con claridad.
+- Un diseño que transmita confianza sin parecer un currículum.
+
+Reutilizá los recursos existentes cuando corresponda.
+
+No inventes credenciales, clientes ni experiencias.
+
+### 3.9. Precio y preventa
+
+Los precios actuales carecen de suficiente protagonismo.
+
+Datos existentes:
+
+- Precio de lista: ARS 350.000.
+- Preventa: ARS 250.000.
+
+Conservá estos valores.
+
+Rediseñá la sección para que:
+
+- El precio de preventa destaque claramente.
+- La comparación sea fácil de comprender.
+- El beneficio económico sea evidente.
+- El CTA esté integrado con la información comercial.
+- No existan elementos visuales que distraigan de la decisión.
+
+No inventes fechas límite ni condiciones comerciales.
+
+### 3.10. Preguntas frecuentes
+
+La sección actual es demasiado extensa y repetitiva visualmente.
+
+Rediseñá el acordeón.
+
+Mejorá:
+
+- Jerarquía.
+- Espaciado.
+- Indicadores de expansión.
+- Estados interactivos.
+- Legibilidad.
+- Densidad de información.
+
+No elimines preguntas relevantes únicamente para reducir la longitud de la página.
+
+### 3.11. Sistema de diseño
+
+Establecé un sistema consistente de:
+
+- Contenedores.
+- Márgenes.
+- Espaciados.
+- Tipografía.
+- Colores.
+- Bordes.
+- Sombras.
+- Radios.
+- Estados interactivos.
+
+Corregí las inconsistencias de alineación y proporciones.
+
+El resultado debe sentirse como una experiencia diseñada integralmente, no como componentes independientes ensamblados.
+
+---
+
+## 4. Animaciones e interactividad
+
+Quiero animaciones reales y funcionales.
+
+El proyecto contempla GSAP. Verificá si está disponible y utilizalo cuando corresponda.
+
+Implementá:
+
+1. Animación de entrada en el hero.
+2. Apariciones progresivas durante el scroll.
+3. Representación animada de la metodología.
+4. Microinteracciones en botones y controles.
+5. Transiciones coherentes entre estados interactivos.
+
+Las animaciones deben aportar valor.
+
+Evitá efectos excesivos o movimientos que dificulten la lectura.
+
+Respetá `prefers-reduced-motion`.
+
+No sacrifiques rendimiento ni accesibilidad.
+
+---
+
+## 5. Arquitectura de contenidos
+
+Reorganizá la landing para construir una narrativa comercial convincente.
+
+Orden sugerido:
+
+1. Hero y propuesta de valor.
+2. Resultados del curso.
+3. Diferencial de Vibe Coding Estructurado.
+4. Metodología.
+5. Programa de cinco clases.
+6. Entregables.
+7. Instructor.
+8. Precio y preventa.
+9. Preguntas frecuentes.
+10. CTA final.
+
+Podés ajustar el orden si encontrás una solución mejor.
+
+No repitas información del instructor en múltiples secciones.
+
+No repitas constantemente los mismos conceptos sobre agentes, calidad, documentación y validación humana.
+
+Cada sección debe aportar información nueva.
+
+---
+
+## 6. Redacción comercial
+
+Revisá todos los textos.
+
+Utilizá español de Argentina y voseo natural.
+
+El tono debe ser:
+
+- Profesional.
+- Cercano.
+- Claro.
+- Directo.
+- Convincente.
+- Orientado a resultados.
+
+Evitá lenguaje burocrático, frases genéricas y tecnicismos innecesarios.
+
+El visitante debe comprender rápidamente:
+
+- Qué es el curso.
+- Para quién está pensado.
+- Qué problema resuelve.
+- Qué aprenderá.
+- Qué podrá construir.
+- Por qué es diferente.
+- Cómo consultar o inscribirse.
+
+No exageres las promesas.
+
+No inventes información.
+
+---
+
+## 7. Eliminación de información interna
+
+Este requisito es obligatorio.
+
+La implementación actual muestra expresiones como:
+
+- «Se confirmará con Esteban y Sol».
+- «Contenidos sujetos a validación».
+- «Por confirmar».
+- «Formulario en preparación».
+- «Contacto pendiente».
+- «Antes de publicar».
+- «Integraciones en proceso».
+
+**Ninguna de estas expresiones debe aparecer en la interfaz pública.**
+
+Son notas internas.
+
+Si falta información:
+
+1. No inventes datos.
+2. No muestres notas de planificación.
+3. Omití temporalmente elementos que no puedan presentarse correctamente.
+4. Documentá los pendientes internamente.
+
+No conviertas información faltante en contenido comercial.
+
+---
+
+## 8. WhatsApp: contacto principal
+
+Incorporá WhatsApp como canal principal de consultas.
+
+Número proporcionado:
+
+**+1123907329**
+
+Se indicó como un número de Argentina.
+
+Antes de generar el enlace definitivo, verificá si el número tiene el formato internacional completo requerido por WhatsApp.
+
+No inventes prefijos ni dígitos faltantes.
+
+Si no podés determinar un destinatario válido, implementá el componente dejando el número configurable y documentá el bloqueo. No actives un enlace hacia un número supuesto.
+
+### Botón flotante
+
+Implementá un botón flotante de WhatsApp:
+
+- Fijo en la esquina inferior derecha.
+- Visible durante todo el desplazamiento.
+- Con ícono reconocible de WhatsApp.
+- Con tamaño adecuado para dispositivos táctiles.
+- Con contraste suficiente.
+- Con estados hover y focus.
+- Accesible mediante teclado.
+- Responsive.
+- Sin tapar contenido importante.
+
+Debe aparecer por encima del contenido normal, sin interferir con menús o diálogos.
+
+### Mensaje predeterminado
+
+El mensaje debe ser:
+
+«Hola, quiero recibir información sobre el curso Vibe Coding Estructurado. ¿Me pueden contar cómo participar?»
+
+Codificá correctamente el texto en la URL.
+
+### Integración de CTA
+
+Utilizá WhatsApp para consultas comerciales cuando corresponda.
+
+Diferenciá claramente:
+
+- Solicitar información.
+- Consultar por el curso.
+- Consultar por la preventa.
+- Inscribirse.
+
+No presentes una conversación de WhatsApp como una inscripción confirmada.
+
+Eliminá botones deshabilitados que anuncien enlaces pendientes.
+
+---
+
+## 9. Información comercial
+
+Conservá los datos confirmados existentes.
+
+No inventes:
+
+- Fechas.
+- Horarios.
+- Cupos.
+- Descuentos.
+- Políticas de cancelación.
+- Certificados.
+- Medios de pago.
+- Condiciones comerciales.
+
+No conviertas información tentativa en afirmaciones definitivas.
+
+La página debe ser comercialmente convincente sin dejar de ser honesta.
+
+---
+
+## 10. Restricciones técnicas y de ejecución
+
+Trabajá sobre la aplicación existente.
+
+No reinicialices el proyecto.
+
+No reinstales dependencias.
+
+No agregues librerías innecesarias.
+
+Conservá React, TypeScript, Tailwind y las tecnologías existentes que resulten adecuadas.
+
+### Prohibiciones explícitas
+
+**No ejecutes:**
+
+- `npm run dev`.
+- Playwright.
+- Navegadores automatizados.
+- Servidores de desarrollo.
+- Procesos persistentes.
+- Capturas automatizadas.
+- Herramientas de inspección visual automatizada.
+
+Yo voy a iniciar la aplicación y realizar la revisión visual manualmente.
+
+No abras consolas adicionales ni dejes procesos ejecutándose.
+
+### Eficiencia
+
+- Inspeccioná el proyecto una sola vez inicialmente, salvo necesidades concretas posteriores.
+- Evitá comandos redundantes.
+- No repitas verificaciones sin motivo.
+- Agrupá operaciones relacionadas cuando sea seguro.
+- Utilizá mecanismos adecuados para editar archivos.
+- No reinstales herramientas existentes.
+- No investigues repetidamente información ya disponible.
+
+No sacrifiques calidad por reducir operaciones.
+
+---
+
+## 11. Validación técnica
+
+Al finalizar, ejecutá:
+
+`npm run build`
+
+Si falla, corregí los errores y volvé a ejecutar la compilación.
+
+No ejecutes pruebas visuales automatizadas.
+
+No inicies el servidor de desarrollo.
+
+Revisá estáticamente, en la medida de lo posible:
+
+- Estructura de componentes.
+- Errores de TypeScript.
+- Enlaces configurados.
+- Animaciones implementadas.
+- Accesibilidad básica.
+- Ausencia de textos internos.
+- Ausencia de información inventada.
+
+No afirmes haber comprobado visualmente el resultado.
+
+Esa revisión la realizaré personalmente.
+
+---
+
+## 12. Criterios de aceptación
+
+Consideraré satisfactoria la tarea cuando:
+
+1. El diseño sea sustancialmente diferente del actual.
+2. Exista una identidad visual propia.
+3. El hero tenga una composición profesional.
+4. La navegación esté correctamente distribuida.
+5. Los números tengan una jerarquía visual adecuada.
+6. La metodología sea visualmente protagonista.
+7. Las secciones no repitan constantemente el mismo diseño de tarjetas.
+8. El programa tenga una presentación atractiva.
+9. Los entregables comuniquen resultados tangibles.
+10. La sección del instructor esté bien compuesta.
+11. El precio de preventa tenga protagonismo.
+12. Las FAQ tengan una experiencia de uso cuidada.
+13. Existan animaciones reales y con propósito.
+14. No aparezcan notas internas.
+15. No exista información comercial inventada.
+16. El botón flotante de WhatsApp esté implementado y utilice un destinatario validado.
+17. La aplicación compile correctamente.
+18. La Skill `frontend-design` se haya aplicado efectivamente.
+
+---
+
+## 13. Forma de trabajo
+
+Primero:
+
+1. Leé la Skill `frontend-design`.
+2. Inspeccioná brevemente la implementación actual.
+3. Definí una dirección artística concreta.
+4. Identificá los cambios estructurales necesarios.
+
+Después, implementá el rediseño completo.
+
+No te detengas después de presentar el plan.
+
+No solicites confirmación para decisiones visuales normales.
+
+Si encontrás información comercial faltante, no inventes datos ni bloquees todo el trabajo: documentá el pendiente y continuá con las partes independientes.
+
+### Entrega final
+
+Informá brevemente:
+
+- Cambios visuales realizados.
+- Mejoras de arquitectura de contenidos.
+- Animaciones implementadas.
+- Aplicación concreta de la Skill.
+- Resultado de `npm run build`.
+- Pendientes que requieren información adicional.
+- Aspectos reservados para mi validación manual.
+
+**No consideres que el trabajo está terminado solamente porque la aplicación compila.**
+
+El objetivo es entregar una landing que refleje la calidad, modernidad y profesionalismo de un curso sobre desarrollo estructurado asistido por inteligencia artificial.

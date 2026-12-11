@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply font-body text-vibe-ice antialiased;
+  background-color: #030111;
+}
+
+a {
+  @apply text-vibe-cobalt transition-colors duration-200 hover:text-vibe-ice;
+}
+
+section {
+  @apply relative isolate;
+}
+
+::selection {
+  background: rgba(62, 99, 255, 0.35);
+  color: #030111;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply font-display text-vibe-ice;
+}
+
+@layer components {
+  .section-heading {
+    @apply font-display text-[2.8rem] font-bold leading-[1.05] tracking-[-0.025em] md:text-[3.35rem];
+  }
+
+  .section-light {
+    background-color: #f3f5ff;
+  }
+
+  .ambient-hero {
+    background-color: #050314;
+    background-image:
+      radial-gradient(circle at 12% 20%, rgba(73, 88, 190, 0.3), transparent 34%),
+      radial-gradient(circle at 84% 22%, rgba(126, 109, 190, 0.2), transparent 32%),
+      radial-gradient(ellipse at 62% 88%, rgba(40, 61, 142, 0.18), transparent 42%),
+      linear-gradient(135deg, rgba(14, 13, 38, 0.65), rgba(3, 1, 17, 0.2));
+  }
+
+  .audience-showcase {
+    background-color: #eef0fb;
+    background-image:
+      radial-gradient(ellipse at 15% 18%, rgba(112, 91, 183, 0.08), transparent 38%),
+      radial-gradient(ellipse at 88% 72%, rgba(62, 99, 255, 0.07), transparent 40%),
+      linear-gradient(180deg, #f3f5ff, #eceef9);
+  }
+
+  .audience-showcase::before {
+    position: absolute;
+    inset: 0;
+    content: '';
+    pointer-events: none;
+    opacity: 0.55;
+    background-image:
+      linear-gradient(120deg, transparent 20%, rgba(90, 73, 150, 0.05) 21%, transparent 22%),
+      linear-gradient(65deg, transparent 72%, rgba(62, 99, 255, 0.06) 73%, transparent 74%);
+  }
+
+  .audience-profile {
+    position: relative;
+    border: 1px solid rgba(243, 245, 255, 0.08);
+    background: #090719;
+    box-shadow: 0 30px 90px -55px rgba(0, 0, 0, 0.95);
+  }
+
+  .audience-profile::after {
+    position: absolute;
+    top: 18.7rem;
+    right: -2rem;
+    left: -2rem;
+    z-index: 1;
+    height: 1.8rem;
+    content: '';
+    transform: rotate(-1deg);
+    background: #090719;
+    clip-path: polygon(0 38%, 6% 55%, 13% 24%, 21% 58%, 30% 35%, 40% 64%, 51% 28%, 63% 58%, 74% 31%, 86% 60%, 100% 36%, 100% 100%, 0 100%);
+  }
+
+  @media (min-width: 640px) {
+    .audience-profile::after {
+      top: 19.65rem;
+    }
+  }
+
+  .ambient-outcomes {
+    background-color: #080719;
+    background-image:
+      radial-gradient(ellipse at 0% 48%, rgba(72, 91, 190, 0.12), transparent 42%),
+      linear-gradient(110deg, rgba(8, 6, 23, 0.95), rgba(17, 20, 51, 0.72));
+  }
+
+  .ambient-curriculum {
+    background-color: #0c1028;
+    background-image:
+      radial-gradient(ellipse at 82% 18%, rgba(99, 77, 157, 0.13), transparent 40%),
+      radial-gradient(ellipse at 18% 100%, rgba(43, 70, 150, 0.11), transparent 44%);
+  }
+
+  .ambient-deliverables {
+    background-color: #0b0d21;
+    background-image:
+      radial-gradient(ellipse at 20% 72%, rgba(49, 78, 155, 0.16), transparent 42%),
+      radial-gradient(ellipse at 100% 0%, rgba(108, 74, 147, 0.1), transparent 38%);
+  }
+
+  .ambient-pricing {
+    background-color: #080615;
+    background-image:
+      radial-gradient(ellipse at 10% 20%, rgba(62, 76, 156, 0.2), transparent 38%),
+      radial-gradient(ellipse at 86% 58%, rgba(98, 63, 143, 0.2), transparent 42%),
+      linear-gradient(135deg, rgba(10, 8, 27, 0.96), rgba(16, 13, 39, 0.8), rgba(6, 5, 18, 0.98));
+  }
+
+  .ambient-cta {
+    background-color: #080718;
+    background-image:
+      radial-gradient(circle at 18% 45%, rgba(62, 99, 255, 0.22), transparent 34%),
+      radial-gradient(circle at 82% 16%, rgba(159, 115, 190, 0.15), transparent 32%),
+      linear-gradient(180deg, rgba(8, 7, 24, 0.8), #060512);
+  }
+}

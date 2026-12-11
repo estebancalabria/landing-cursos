@@ -1,0 +1,34 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="robotBody" x1="60" y1="40" x2="260" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F4BFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#6AB4FF" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="robotGlow" x1="160" y1="10" x2="160" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#1F4BFF" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="shadow" x="-20" y="200" width="360" height="120" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feOffset dy="8"/>
+      <feBlend in="SourceGraphic" in2="blur" mode="normal"/>
+    </filter>
+  </defs>
+  <ellipse cx="160" cy="250" rx="110" ry="35" fill="#0B1633" opacity="0.35" filter="url(#shadow)"/>
+  <path d="M94 98C94 70.386 116.386 48 144 48H176C203.614 48 226 70.386 226 98V150C226 177.614 203.614 200 176 200H144C116.386 200 94 177.614 94 150V98Z" fill="url(#robotBody)" stroke="#6AB4FF" stroke-width="3"/>
+  <rect x="118" y="96" width="84" height="48" rx="18" fill="#040A1A" stroke="#6AB4FF" stroke-width="2"/>
+  <circle cx="146" cy="120" r="10" fill="#6AB4FF"/>
+  <circle cx="174" cy="120" r="10" fill="#6AB4FF"/>
+  <rect x="122" y="158" width="80" height="18" rx="9" fill="#040A1A" stroke="#6AB4FF" stroke-width="2"/>
+  <circle cx="160" cy="167" r="6" fill="#6AB4FF"/>
+  <path d="M80 140C64 140 52 126 52 109C52 92 66 78 84 78" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M240 140C256 140 268 126 268 109C268 92 254 78 236 78" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 200V234C120 254 136 270 156 270H164C184 270 200 254 200 234V200" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+  <rect x="132" y="228" width="56" height="28" rx="12" fill="#040A1A" stroke="#6AB4FF" stroke-width="2"/>
+  <path d="M96 116L72 132" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M224 116L248 132" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="160" cy="74" r="24" fill="url(#robotGlow)" opacity="0.7"/>
+  <circle cx="160" cy="74" r="10" fill="#6AB4FF"/>
+  <path d="M150 84L136 98" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M170 84L184 98" stroke="#6AB4FF" stroke-width="4" stroke-linecap="round"/>
+</svg>

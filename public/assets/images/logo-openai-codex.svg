@@ -1,0 +1,8 @@
+<svg width="220" height="64" viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(16,8) scale(2)" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12.019 16.225L8.35 14.13m3.669 2.096l3.65-2.129m-3.65 2.13L9.183 17.88l-5.196-3a5 5 0 0 1-.714-.498m5.077-.252L5.5 12.5v-6q0-.444.075-.867m2.775 8.496l-.018-4.225m5.97-6.652a5.001 5.001 0 0 0-8.727 2.38a5 5 0 0 0-3.126 5.79a4.998 4.998 0 0 0 .911 6.674a5.002 5.002 0 0 0 5.434 3.772a5 5 0 0 0 6.227-.331a4.997 4.997 0 0 0 7.907-2.776a5 5 0 0 0-.913-4.724a5 5 0 0 0 .003-5.354a4.999 4.999 0 0 0-5.145-3.88"/>
+  </g>
+  <text x="70" y="38" fill="#FFFFFF" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="24" font-weight="600" letter-spacing="0.04em">
+    OpenAI Codex
+  </text>
+</svg>

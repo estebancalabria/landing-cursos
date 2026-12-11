@@ -1,0 +1,12 @@
+{
+  "navigationFallback": {
+    "rewrite": "index.html",
+    "exclude": ["*.{css,js,png,jpg,svg,woff2,woff}"]
+  },
+  "routes": [
+    {
+      "route": "/api/*",
+      "statusCode": 404
+    }
+  ]
+}
