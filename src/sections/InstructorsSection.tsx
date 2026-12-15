@@ -36,16 +36,16 @@ export function InstructorsSection() {
             </div>
           </div>
         </div>
-        <div className="space-y-6" data-instructor="content">
+        <div className="space-y-7" data-instructor="content">
           <h2 className="section-heading text-vibe-void">Instructor</h2>
-          <p className="font-display text-3xl font-semibold leading-tight text-vibe-cobalt">Esteban Calabria</p>
-          <p className="text-lg font-semibold leading-relaxed text-vibe-night">
+          <p className="font-display text-4xl font-semibold leading-tight text-vibe-cobalt">Esteban Calabria</p>
+          <p className="text-xl font-semibold leading-relaxed text-vibe-night">
             Microsoft Certified Trainer
           </p>
-          <p className="max-w-2xl text-lg leading-relaxed text-vibe-night/75">
+          <p className="max-w-2xl text-lg leading-8 text-vibe-night/80">
             Licenciado en Análisis de Sistemas y profesional especializado en ingeniería de software, Azure, DevOps e Inteligencia Artificial.
           </p>
-          <p className="max-w-2xl text-base leading-relaxed text-vibe-night/75">
+          <p className="max-w-2xl text-[1.05rem] leading-7 text-vibe-night/80">
             Dicta capacitaciones técnicas para desarrolladores y equipos, con foco en aplicar IA de manera estructurada dentro de procesos de software reales.
           </p>
           <a

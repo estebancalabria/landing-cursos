@@ -79,22 +79,22 @@ export function CurriculumSection() {
             Los principales temas que vamos a trabajar durante la capacitación.
           </p>
         </div>
-        <div className="grid gap-x-12 gap-y-10 md:grid-cols-2">
+        <div className="grid gap-x-14 gap-y-11 md:grid-cols-2">
           {topics.map((topic) => (
             <article
               key={topic.number}
-              className="grid grid-cols-[auto,1fr] gap-5 border-t border-vibe-ice/15 pt-6"
+              className="grid grid-cols-[3.25rem_minmax(0,1fr)] gap-5 border-t border-vibe-ice/15 pt-7"
               data-curriculum="item"
             >
-              <span className="font-display text-3xl font-semibold text-vibe-lilac">{topic.number}</span>
+              <span className="font-display text-3xl font-semibold leading-none text-vibe-lilac">{topic.number}</span>
               <div className="space-y-4">
-                <h3 className="font-display text-xl font-semibold leading-snug text-vibe-ice sm:text-2xl">
+                <h3 className="font-display text-[1.45rem] font-semibold leading-tight text-vibe-ice sm:text-[1.6rem]">
                   {topic.title}
                 </h3>
-                <ul className="space-y-2.5 text-base leading-relaxed text-vibe-ice/72">
+                <ul className="space-y-3 text-[1.05rem] leading-7 text-vibe-ice/80">
                   {topic.items.map((item) => (
                     <li key={item} className="flex gap-3">
-                      <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-vibe-coral" />
+                      <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-vibe-coral" />
                       <span>{item}</span>
                     </li>
                   ))}

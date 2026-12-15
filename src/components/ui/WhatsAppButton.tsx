@@ -1,5 +1,10 @@
 import { useEffect, useState } from 'react'
-import { WHATSAPP_IS_CONFIGURED, WHATSAPP_LINK, WHATSAPP_PHONE_RAW } from '../../constants/contact'
+import {
+  createWhatsAppLink,
+  WHATSAPP_IS_CONFIGURED,
+  WHATSAPP_MESSAGE,
+  WHATSAPP_PHONE_RAW,
+} from '../../constants/contact'
 
 function classNames(...inputs: Array<string | undefined | false>) {
   return inputs.filter(Boolean).join(' ')
@@ -28,18 +33,21 @@ const WhatsappGlyph = ({ size = 20, className }: { size?: number; className?: st
 
 type WhatsAppButtonProps = {
   label?: string
+  message?: string
   variant?: 'solid' | 'ghost' | 'floating'
   className?: string
 }
 
 export function WhatsAppButton({
   label = 'Consultar por WhatsApp',
+  message = WHATSAPP_MESSAGE,
   variant = 'solid',
   className,
 }: WhatsAppButtonProps) {
   const [showFloatingPrompt, setShowFloatingPrompt] = useState(false)
   const [floatingPromptRound, setFloatingPromptRound] = useState(0)
   const isFloating = variant === 'floating'
+  const href = createWhatsAppLink(message)
   const baseStyles = {
     solid:
       'inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-[#030111] shadow-soft transition hover:bg-[#1ebe57] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]',
@@ -100,7 +108,7 @@ export function WhatsAppButton({
     setFloatingPromptRound((round) => round + 1)
   }
 
-  if (WHATSAPP_IS_CONFIGURED && WHATSAPP_LINK) {
+  if (WHATSAPP_IS_CONFIGURED && href) {
     if (isFloating) {
       return (
         <div className="fixed bottom-6 right-6 z-40 flex items-end gap-3 md:bottom-8 md:right-8">
@@ -124,7 +132,7 @@ export function WhatsAppButton({
             </div>
           ) : null}
           <a
-            href={WHATSAPP_LINK}
+            href={href}
             target="_blank"
             rel="noreferrer"
             className={classNames(baseStyles[variant], '!static', className)}
@@ -138,7 +146,7 @@ export function WhatsAppButton({
 
     return (
       <a
-        href={WHATSAPP_LINK}
+        href={href}
         target="_blank"
         rel="noreferrer"
         className={classNames(baseStyles[variant], className)}

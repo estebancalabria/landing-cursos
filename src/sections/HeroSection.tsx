@@ -67,6 +67,7 @@ export function HeroSection() {
               <h1 className="font-display text-5xl font-bold leading-[0.96] tracking-[-0.04em] text-vibe-ice sm:text-[4.25rem] lg:text-[4.75rem]">
                 <span className="block">Vibe Coding</span>
                 <span className="block">Estructurado</span>
+                <span className="block">con GitHub Copilot</span>
               </h1>
               <p className="max-w-[650px] font-display text-2xl font-medium leading-snug text-vibe-ice sm:text-[1.85rem]">
                 Desarrollá software con IA siguiendo un método profesional.
@@ -112,7 +113,7 @@ export function HeroSection() {
               </div>
               <div className="mt-3 flex flex-wrap items-center gap-2 text-sm text-vibe-ice/60">
                 <span>Precio regular:</span>
-                <span className="text-vibe-ice/70 line-through decoration-white/35">ARS 350.000</span>
+                <span className="text-vibe-ice/70 line-through decoration-white/35">USD 210 / ARS 350.000</span>
               </div>
             </div>
           </div>

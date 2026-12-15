@@ -46,7 +46,7 @@ export function Header() {
           </span>
           <span className="flex flex-col">
             <span className="font-display text-base font-semibold tracking-tight">Vibe Coding</span>
-            <span className="font-mono text-xs text-white/60">Estructurado con IA</span>
+            <span className="font-mono text-xs text-white/60">Estructurado con GitHub Copilot</span>
           </span>
         </a>
         <nav className="hidden items-center gap-9 text-sm font-medium text-white/70 xl:flex">

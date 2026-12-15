@@ -54,14 +54,14 @@ export function DeliverablesSection() {
             Materiales y recursos reutilizables para aplicar el método durante y después de la capacitación.
           </p>
         </div>
-        <div className="grid gap-x-12 gap-y-0 border-y border-vibe-ice/12 md:grid-cols-2">
+        <div className="grid gap-x-14 gap-y-0 border-y border-vibe-ice/12 md:grid-cols-2">
           {deliverables.map((item, index) => {
             const Icon = item.icon
 
             return (
               <article
                 key={item.title}
-                className={`grid gap-5 border-vibe-ice/12 py-7 sm:grid-cols-[auto_1fr] sm:items-start sm:px-3 ${
+                className={`grid gap-5 border-vibe-ice/12 py-8 sm:grid-cols-[3rem_minmax(0,1fr)] sm:items-start sm:px-3 ${
                   index > 0 ? 'border-t' : ''
                 } ${index > 1 ? 'md:border-t' : 'md:border-t-0'} ${
                   index % 2 === 1 ? 'md:border-l md:pl-12' : 'md:pr-8'
@@ -72,8 +72,10 @@ export function DeliverablesSection() {
                   <Icon className="h-5 w-5" aria-hidden />
                 </div>
                 <div className="space-y-2">
-                  <h3 className="font-display text-2xl font-semibold leading-tight text-vibe-ice">{item.title}</h3>
-                  <p className="max-w-xl text-base leading-relaxed text-vibe-ice/70">{item.description}</p>
+                  <h3 className="font-display text-[1.45rem] font-semibold leading-tight text-vibe-ice sm:text-2xl">
+                    {item.title}
+                  </h3>
+                  <p className="max-w-xl text-[1.05rem] leading-7 text-vibe-ice/78">{item.description}</p>
                 </div>
               </article>
             )

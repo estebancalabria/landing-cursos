@@ -33,11 +33,26 @@ h4 {
 
 @layer components {
   .section-heading {
-    @apply font-display text-[2.8rem] font-bold leading-[1.05] tracking-[-0.025em] md:text-[3.35rem];
+    @apply font-display text-[2.65rem] font-bold leading-[1.04] tracking-[-0.025em] md:text-[3rem];
   }
 
   .section-light {
     background-color: #f3f5ff;
+  }
+
+  .recommendation-card {
+    animation: recommendation-card-in 320ms ease-out;
+  }
+
+  @keyframes recommendation-card-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   .ambient-hero {
@@ -115,11 +130,19 @@ h4 {
       radial-gradient(ellipse at 100% 0%, rgba(108, 74, 147, 0.1), transparent 38%);
   }
 
-  .ambient-pricing {
+  .ambient-testimonials {
+    background-color: #09081b;
+    background-image:
+      radial-gradient(ellipse at 18% 20%, rgba(62, 99, 255, 0.14), transparent 40%),
+      radial-gradient(ellipse at 82% 85%, rgba(120, 79, 161, 0.12), transparent 42%),
+      linear-gradient(145deg, rgba(7, 6, 19, 0.96), rgba(16, 13, 36, 0.82));
+  }
+
+  .ambient-faq {
     background-color: #080615;
     background-image:
-      radial-gradient(ellipse at 10% 20%, rgba(62, 76, 156, 0.2), transparent 38%),
-      radial-gradient(ellipse at 86% 58%, rgba(98, 63, 143, 0.2), transparent 42%),
+      radial-gradient(ellipse at 12% 70%, rgba(62, 76, 156, 0.16), transparent 40%),
+      radial-gradient(ellipse at 88% 20%, rgba(98, 63, 143, 0.14), transparent 42%),
       linear-gradient(135deg, rgba(10, 8, 27, 0.96), rgba(16, 13, 39, 0.8), rgba(6, 5, 18, 0.98));
   }
 

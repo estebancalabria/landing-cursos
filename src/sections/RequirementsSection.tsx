@@ -53,11 +53,13 @@ export function RequirementsSection() {
             Lo necesario para aprovechar la capacitación sin convertirla en un curso introductorio.
           </p>
         </div>
-        <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
+        <div className="grid gap-x-14 gap-y-9 md:grid-cols-2">
           {requirements.map((requirement) => (
-            <div key={requirement.title} className="border-l-2 border-vibe-cobalt pl-6" data-requirements="item">
-              <h3 className="font-display text-xl font-semibold text-vibe-void sm:text-2xl">{requirement.title}</h3>
-              <p className="mt-3 text-base leading-relaxed text-vibe-night/75">{requirement.content}</p>
+            <div key={requirement.title} className="border-l-2 border-vibe-cobalt pl-7" data-requirements="item">
+              <h3 className="font-display text-[1.4rem] font-semibold leading-tight text-vibe-void sm:text-2xl">
+                {requirement.title}
+              </h3>
+              <p className="mt-4 text-[1.05rem] leading-7 text-vibe-night/80">{requirement.content}</p>
             </div>
           ))}
         </div>

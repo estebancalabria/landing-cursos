@@ -70,19 +70,19 @@ export function FAQSection() {
   })
 
   return (
-    <Section id="faq" size="lg" className="bg-[#fafbff] text-vibe-void">
+    <Section id="faq" size="lg" className="ambient-faq text-vibe-ice">
       <div ref={ref} className="space-y-8">
         <div className="max-w-3xl space-y-3" data-faq="heading">
-          <h2 className="section-heading text-vibe-void">Preguntas frecuentes</h2>
-          <p className="text-base text-vibe-night/80">Si tu duda no aparece acá, escribinos por WhatsApp y coordinamos una charla rápida.</p>
+          <h2 className="section-heading text-vibe-ice">Preguntas frecuentes</h2>
+          <p className="text-base text-vibe-ice/75">Si tu duda no aparece acá, escribinos por WhatsApp y coordinamos una charla rápida.</p>
         </div>
         <div
-          className="divide-y divide-vibe-night/10 overflow-hidden rounded-3xl border border-vibe-night/10 bg-white/80"
+          className="divide-y divide-vibe-ice/12 overflow-hidden rounded-3xl border border-vibe-ice/12 bg-vibe-night/55"
           data-faq="list"
         >
           {faqs.map((item) => (
-            <details key={item.question} className="group px-6 py-5 text-vibe-night/80">
-              <summary className="flex cursor-pointer items-center justify-between gap-6 text-left text-lg font-semibold text-vibe-void">
+            <details key={item.question} className="group px-6 py-5 text-vibe-ice/75">
+              <summary className="flex cursor-pointer items-center justify-between gap-6 text-left text-lg font-semibold text-vibe-ice">
                 <span>{item.question}</span>
                 <span className="transition-transform group-open:rotate-45" aria-hidden>+</span>
               </summary>
