@@ -8,7 +8,6 @@ npm install
 `
 
 ## Scripts
-
 - 
 pm run dev — inicia el entorno local de desarrollo.
 - 
